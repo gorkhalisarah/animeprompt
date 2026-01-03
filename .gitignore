@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Allow script folder
+!script/
+!script/**
+
+# Allow gitignore itself
+!.gitignore
+
+# (Optional) Allow README
+!README.md
