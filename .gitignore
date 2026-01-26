@@ -4,7 +4,8 @@
 # Allow script folder
 !script/
 !script/**
-
+!Reports/
+!Reports/**
 # Allow gitignore itself
 !.gitignore
 
